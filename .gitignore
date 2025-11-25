@@ -1,0 +1,110 @@
+############################
+# Unity Generated Folders
+############################
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Crash Reports
+sysinfo.txt
+
+############################
+# Unity Cache & Analysis
+############################
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+############################
+# VS Code
+############################
+.vscode/
+.history/
+*.code-workspace
+
+############################
+# OS Files
+############################
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+############################
+# Builds & Packages
+############################
+*.apk
+*.aab
+*.unitypackage
+
+############################
+# Auto-Generated C# Files
+############################
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+
+############################
+# TextMesh Pro
+############################
+[Tt]extMesh Pro/
+/Assets/TextMesh Pro/Resources/*.asset
+
+############################
+# Addressables
+############################
+/Assets/AddressableAssetsData/*/*.bin*
+/Assets/AddressableAssetsData/link.xml
+
+############################
+# PlasticSCM
+############################
+/.plastic/
+
+############################
+# Collaborate
+############################
+/.collab/
+
+############################
+# Gradle (Android)
+############################
+.gradle/
+**/gradle-wrapper.jar
+**/gradle-wrapper.properties
+
+############################
+# Cache
+############################
+*.cache
+
+############################
+# Override: Keep Scripts & Assets
+############################
+!Assets/**/*.cs
+!Assets/**/*.shader
+!Assets/**/*.mat
+!Assets/**/*.prefab
+!Assets/**/*.unity
+!Assets/**/*.meta
